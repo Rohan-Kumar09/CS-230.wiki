@@ -9,5 +9,6 @@ Key Result 6: Launch the app. <br> <br>
 Objective 2: Enhance the User Experience.<br>
 Key Result 1: Have a 5% increase in users every month through well made and precisely targeted advertisements.<br>
 Key Result 2: Have a user satisfaction of no less than 80%, done through surveys taken from users ranging from 5 days to a month of usage.<br>
-Key Result 3: Implement or improve a minimum of 4 features based on the feedback from users.<br>
-Objective 3: 
+Key Result 3: Implement or improve a minimum of 4 features based on the feedback from users.<br><br>
+Objective 3: Improve Service Accuracy
+Key Result 1: 
