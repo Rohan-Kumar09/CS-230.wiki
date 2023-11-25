@@ -10,5 +10,9 @@ Objective 2: Enhance the User Experience.<br>
 Key Result 1: Have a 5% increase in users every month through well made and precisely targeted advertisements.<br>
 Key Result 2: Have a user satisfaction of no less than 80%, done through surveys taken from users ranging from 5 days to a month of usage.<br>
 Key Result 3: Implement or improve a minimum of 4 features based on the feedback from users.<br><br>
-Objective 3: Improve Service Accuracy
-Key Result 1: 
+Objective 3: Improve Service Accuracy<br>
+Key Result 1: Get an Accuracy of over 95% in detecting allergens in food items.<br>
+Key Result 2: Achieve an accuracy of 100% within the next 5 years of app development.<br><br>
+Objective 4: Monetization<br>
+Key Result 1: Gain at least 6 sponsors for the app's in-app advertisements.<br>
+Key Result 2: Have purchasable Premium features that increase the quality of life while create no hindrance in the main purpose of the app.<br>
