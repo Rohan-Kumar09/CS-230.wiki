@@ -15,11 +15,11 @@ B. Long-Term Vision Statement <br>
 C. External Opportunities That Exist  <br>
    For opportunities and co-marketing, our company would work great with the company Yummy Recipes & Cooking Tools, in addition to providing information on foods to avoid in case of allergies and foods that contain vitamins. Being in collaboration with this company would offer our users the ability to find recipes and meal plans customized to their needs. Being in partnership with this company would enhance the overall culinary experience for our users, ensuring they can enjoy delicious and safe meals aligned with their nutritional requirements. Our company’s funding opportunities would also require funding. We would like to get help from the American Seed Fund, this investment company invests in innovative tech that would change the world & help in healthcare. For example, they invested in Forecast Orthopedics Inc. This company created antibiotics to fight joint infections and has helped millions around the world. It would be great to receive funding from a reputable organization with a track record of supporting transformative technologies, aligning with our mission to enhance food safety and health through the Allergens app. It would also be great to present our app at the DeveloperWeek as each year, "8000++ developers, engineers, software architects, dev teams, managers, and executives from 70+ countries gather for DeveloperWeek, San Francisco Bay Area." This would be a great place to present AllergenScan and to get our company connected with potential collaborators and propel our company into the spotlight within the tech community. <br>
 Website to Yummy Recipes & Cooking Tools: <br>
-   https://www.yummly.com/?correlationId=866773fb-048a-4464-8bb4-008cc64e0c12&irclickid=RUG3BN2bSxyPUdHS3AzPOUtwUkFXqlzkEUW8xo0&irgwc=1
+   https://www.yummly.com/?correlationId=866773fb-048a-4464-8bb4-008cc64e0c12&irclickid=RUG3BN2bSxyPUdHS3AzPOUtwUkFXqlzkEUW8xo0&irgwc=1 <br>
 Website To American Seed Fund: <br>
-   https://seedfund.nsf.gov/portfolio/details/?company=forecast-orthopedics-inc
+   https://seedfund.nsf.gov/portfolio/details/?company=forecast-orthopedics-inc.  <br>
 Website To DeveloperWeek: <br>
-   https://www.developerweek.com/about/
+   https://www.developerweek.com/about/.  <br>
 
     
 
