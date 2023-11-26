@@ -21,5 +21,11 @@ Website To American Seed Fund: <br>
 Website To DeveloperWeek: <br>
    https://www.developerweek.com/about/.  <br>
 
+E. Strategy <br>
+
+F. SLogan <br>
+"Alleregns: Safer, Nutritional, Allergy & Vitamin Free Tomorrow"  
+
+
     
 
