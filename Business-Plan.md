@@ -21,7 +21,7 @@ Website To American Seed Fund: <br>
 Website To DeveloperWeek: <br>
    https://www.developerweek.com/about/.  <br>
 # D. Teams  <br>
-
+[Biographies](https://github.com/Rohan-Kumar09/CS-230)
 
 # E. Strategy: <br>
 At Allergens, our goal is to develop a user-friendly scanning app that becomes a necessity for individuals with dietary restrictions. We aim to reach 100,000 users worldwide and establish partnerships with diverse businesses.
