@@ -1,4 +1,4 @@
-## # **Item 1 : Business Plan <br>**
+**## Item 1 Business Plan**
 # **A. Allergens**
 
 # **B. Long-Term Vision Statement <br>**
