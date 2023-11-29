@@ -1,4 +1,3 @@
-# **Item 1: Business Plan ** <br>
 
 # **A. Allergens ** <br>
 
