@@ -8,6 +8,7 @@ Our founders are a group of college students who lacked vitamins, are allergic t
 
 
 Summary 
+
 Accessibility 
 Openness
 Transparency 
