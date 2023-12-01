@@ -7,7 +7,7 @@ Key Result 4: Create a Database of all that is known to humans about food allerg
 Key Result 5: Keep the Database updated with the most up-to-date research on allergies. <br>
 Key Result 6: Launch the app. <br> <br>
 ### Objective 2: Enhance the User Experience and gain users.<be>
-Key Result 1: Reach the goal of 100,000.
+Key Result 1: Reach the goal of 100,000.<br>
 Key Result 2: Have a 5% increase in users every month through well-made and precisely targeted advertisements.<br>
 Key Result 3: Have a user satisfaction of no less than 80%, done through surveys taken from users ranging from 5 days to a month of usage.<br>
 Key Result 4: Implement or improve a minimum of 4 features based on the feedback from users.<br><br>
