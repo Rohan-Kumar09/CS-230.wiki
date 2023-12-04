@@ -25,7 +25,7 @@ The objective is to measure the persuasion of the advertisements.<br>
 Experiment: Run the advertisements for a month, targeting random people, and check the number of users/downloads. If the number of users and downloads increases by 5% then the advertisements succeed. otherwise, run the experiment again with different advertisements.<br>
 ### 3. Improve service accuracy.<br>
 The objective is to identify potential allergens and contact emergency services as fast as the emergency button is clicked.<br>
-Experiment Send a group of team personnel to 100 restaurants and collect information. If the detection of allergens was greater than 95% then it's a pass. For this experiment devices from all the companies on whose platform the app will be available will be tested.<br>
+Experiment Send a group of our company's personnel to 100 restaurants and collect information. If the detection of allergens was greater than 95% then it's a pass. For this experiment devices from all the companies on whose platform the app will be available will be tested.<br>
 ### 4. Monetization<br>
 The objective is to find the sweet spot for the premium price.<br>
 Launch the app in the testing phase and ask users to take a survey on whether they think that premium is worth the money. Repeat this process until an acceptance of 20% or greater is achieved with overall customer satisfaction.<br>
